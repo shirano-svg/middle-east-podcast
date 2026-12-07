@@ -15,6 +15,15 @@
     <itunes:image href="https://shirano-svg.github.io/middle-east-podcast/cover.jpg"/>
   
     <item>
+      <title>中東ニュース 2026年12月07日</title>
+      <description><![CDATA[2026年12月07日の中東ニュースまとめ。取得記事数: 20本。]]></description>
+      <enclosure url="https://shirano-svg.github.io/middle-east-podcast/audio/ep-20261207.mp3" length="2291181" type="audio/mpeg"/>
+      <guid isPermaLink="false">09175f333e73c3cdbb26a9659b60ade8</guid>
+      <pubDate>Mon, 07 Dec 2026 02:00:03 GMT</pubDate>
+      <itunes:duration>676</itunes:duration>
+    </item>
+
+    <item>
       <title>中東ニュース 2026年12月04日</title>
       <description><![CDATA[2026年12月04日の中東ニュースまとめ。取得記事数: 20本。]]></description>
       <enclosure url="https://shirano-svg.github.io/middle-east-podcast/audio/ep-20261204.mp3" length="2127213" type="audio/mpeg"/>
